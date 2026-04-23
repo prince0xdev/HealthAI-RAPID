@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-sidebar: #1A202C;
+  --color-brand-content: #F0F2F5;
+  --color-brand-primary: #38A169;
+  --color-brand-accent: #F6AD55;
+  --color-brand-text: #1A202C;
+}
+
+body {
+  @apply bg-brand-content text-brand-text font-sans antialiased;
+}
+
+h1, h2, h3, h4 {
+  @apply tracking-tight font-bold;
+}
+
+.technical-panel {
+  @apply bg-white rounded-lg shadow-[0_1px_3px_rgba(0,0,0,0.1)] border-none;
+}
+
+/* Markdown Styling */
+.markdown-body h1 { @apply text-xl font-bold mb-4 mt-2 text-gray-900 border-b pb-2; }
+.markdown-body h2 { @apply text-lg font-bold mb-3 mt-4 text-gray-900; }
+.markdown-body h3 { @apply text-base font-bold mb-2 mt-3 text-gray-800; }
+.markdown-body p { @apply mb-4 leading-relaxed text-gray-700; }
+.markdown-body ul { @apply list-disc pl-5 mb-4 space-y-1 text-gray-700; }
+.markdown-body ol { @apply list-decimal pl-5 mb-4 space-y-1 text-gray-700; }
+.markdown-body strong { @apply font-bold text-gray-900; }
+.markdown-body blockquote { @apply border-l-4 border-gray-200 pl-4 italic text-gray-600 my-4; }
+.markdown-body hr { @apply my-6 border-gray-100; }
+
+.sidebar {
+  @apply bg-brand-sidebar text-white;
+}
+
+.nav-item {
+  @apply px-6 py-4 flex items-center gap-3 cursor-pointer transition-colors opacity-60 hover:bg-white/10 hover:opacity-100;
+}
+
+.nav-item.active {
+  @apply bg-brand-primary opacity-100 border-l-4 border-brand-accent;
+}
+
+.status-badge {
+  @apply px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider;
+}
+
+.badge-green { @apply bg-[#C6F6D5] text-[#22543D]; }
+.badge-amber { @apply bg-[#FEEBC8] text-[#744210]; }
+.badge-red { @apply bg-[#FED7D7] text-[#822727]; }

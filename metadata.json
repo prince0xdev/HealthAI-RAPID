@@ -1,0 +1,6 @@
+{
+  "name": "HealthAI Rapid",
+  "description": "Community Health Assistant for rural Africa. AI-powered symptom assessment, malnutrition vision detection, and epidemic surveillance.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["Symptom Assessment", "Vision Diagnostics", "Epidemic Alert"]
+}
